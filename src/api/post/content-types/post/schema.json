@@ -27,8 +27,9 @@
     },
     "authors": {
       "type": "relation",
-      "relation": "oneToMany",
-      "target": "api::person.person"
+      "relation": "manyToMany",
+      "target": "api::person.person",
+      "mappedBy": "posts"
     },
     "categories": {
       "type": "relation",
@@ -38,12 +39,7 @@
     "image": {
       "type": "media",
       "multiple": false,
-      "allowedTypes": [
-        "images",
-        "files",
-        "videos",
-        "audios"
-      ]
+      "allowedTypes": ["images", "files", "videos", "audios"]
     },
     "body": {
       "type": "blocks"

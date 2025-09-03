@@ -493,6 +493,7 @@ export interface ApiPersonPerson extends Struct.CollectionTypeSchema {
     > &
       Schema.Attribute.Private;
     name: Schema.Attribute.String & Schema.Attribute.Required;
+    posts: Schema.Attribute.Relation<'manyToMany', 'api::post.post'>;
     profilePicture: Schema.Attribute.Media<
       'images' | 'files' | 'videos' | 'audios'
     >;
@@ -515,7 +516,7 @@ export interface ApiPostPost extends Struct.CollectionTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
-    authors: Schema.Attribute.Relation<'oneToMany', 'api::person.person'>;
+    authors: Schema.Attribute.Relation<'manyToMany', 'api::person.person'>;
     body: Schema.Attribute.Blocks;
     categories: Schema.Attribute.Relation<
       'oneToMany',
