@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_specification_specificationseses",
+  "info": {
+    "displayName": "specification"
+  },
+  "options": {},
+  "attributes": {
+    "weight": {
+      "type": "string"
+    },
+    "dimensions": {
+      "type": "string"
+    },
+    "material": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
