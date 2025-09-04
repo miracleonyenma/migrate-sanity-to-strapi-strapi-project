@@ -29,9 +29,9 @@
       "type": "relation",
       "relation": "manyToMany",
       "target": "api::person.person",
-      "mappedBy": "posts"
+      "inversedBy": "posts"
     },
-    "categories": {
+    "category": {
       "type": "relation",
       "relation": "oneToMany",
       "target": "api::category.category"
@@ -39,7 +39,12 @@
     "image": {
       "type": "media",
       "multiple": false,
-      "allowedTypes": ["images", "files", "videos", "audios"]
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
     },
     "body": {
       "type": "blocks"
